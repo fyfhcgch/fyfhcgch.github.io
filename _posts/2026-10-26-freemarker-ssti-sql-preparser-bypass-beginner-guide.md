@@ -1,3 +1,4 @@
+---
 layout: post
 title: "FreeMarker SSTI 全体系：从模板原理、检测指纹到类解析绕过与回显工程（附正方教务未授权 RCE 实战）"
 date: 2026-10-26 20:30:00 +0800
